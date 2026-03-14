@@ -1,7 +1,5 @@
 # Recon Automation Tool
 
-## Deskripsi
-
 Automasi recon sederhana Bash script untuk membantu proses subdomain enumeration secara terstruktur. Script utama membaca daftar domain dari file input, menjalankan proses enumerasi subdomain menggunakan `subfinder`, menghilangkan data duplikat menggunakan `anew`, lalu melakukan pengecekan host yang hidup menggunakan `httpx`.
 
 Hasil akhir akan disimpan ke dalam file output yang terpisah, lengkap dengan progress log dan error log agar proses troubleshooting menjadi lebih mudah.
