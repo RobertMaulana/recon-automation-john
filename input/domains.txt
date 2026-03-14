@@ -1,0 +1,5 @@
+tesla.com
+github.com
+spotify.com
+netflix.com
+python.org
